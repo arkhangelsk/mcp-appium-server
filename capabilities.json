@@ -1,0 +1,24 @@
+{
+  "android": {
+    "platformName": "Android",
+    "appium:platformVersion": "12",
+    "appium:deviceName": "Android Emulator",
+    "appium:app": "/Users/ambreenkhan/ambysan/mcp-appium-server/app/android/wdio.apk",
+    "appium:automationName": "UiAutomator2",
+    "appium:ensureWebviewsHavePages": true,
+    "appium:nativeWebScreenshot": true,
+    "appium:newCommandTimeout": 3600,
+    "appium:connectHardwareKeyboard": true
+  },
+  "ios": {
+    "platformName": "iOS",
+    "appium:platformVersion": "18.6",
+    "appium:deviceName": "iPhone 16",
+    "appium:app": "/Users/ambreenkhan/ambysan/mcp-appium-server/app/android/wdio.apk",
+    "appium:automationName": "XCUITest",
+    "appium:ensureWebviewsHavePages": true,
+    "appium:nativeWebScreenshot": true,
+    "appium:newCommandTimeout": 3600,
+    "appium:connectHardwareKeyboard": true
+  }
+}
